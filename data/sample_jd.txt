@@ -1,0 +1,22 @@
+Senior Data Scientist - AI/ML
+
+We are looking for a highly skilled Senior Data Scientist with 4+ years of experience in machine learning, deep learning, and natural language processing. You will work on building production-grade ML systems, LLM-powered applications, and scalable data pipelines.
+
+Required Qualifications:
+- Bachelor's or Master's degree in Computer Science, Data Science, or related field
+- 4+ years of experience in data science/machine learning
+- Strong proficiency in Python
+- Deep experience with TensorFlow, PyTorch, or similar frameworks
+- Expertise in NLP, transformers, and LLMs
+- Experience with SQL and relational databases
+- Knowledge of Docker and containerization
+- Familiarity with cloud platforms (AWS/GCP/Azure)
+- Strong problem-solving and communication skills
+
+Nice to Have:
+- Experience with RAG systems and vector databases (FAISS, Pinecone)
+- Knowledge of MLOps, CI/CD pipelines
+- Contributions to open-source ML projects
+- Experience with Spark or distributed computing
+
+Required Skills: Python, TensorFlow, PyTorch, NLP, Deep Learning, SQL, Docker, AWS, Git, Machine Learning, Data Analysis, Statistics, Problem Solving, Communication, Scikit-learn

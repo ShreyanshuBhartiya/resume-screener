@@ -1,0 +1,24 @@
+/* Custom styles for AI Resume Screener */
+body {
+    background-color: #0f1117;
+    color: #ffffff;
+}
+
+.stApp {
+    background: #0f1117;
+}
+
+.main-header h1 {
+    background: linear-gradient(90deg, #00d4ff, #7b2ff7);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    font-size: 2.5rem;
+}
+
+.card {
+    background: #1a1d27;
+    border-radius: 12px;
+    padding: 1.5rem;
+    margin: 0.75rem 0;
+    border: 1px solid #2a2d3a;
+}
